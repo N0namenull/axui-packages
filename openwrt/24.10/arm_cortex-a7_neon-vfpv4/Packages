@@ -1,0 +1,15 @@
+Package: axui
+Version: 0.2.0-1
+Depends: iptables-nft, kmod-nft-nat
+Section: net
+Priority: optional
+Maintainer: AxUI maintainers
+License: GPL-3.0-only
+URL: https://github.com/N0namenull/axui
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 27269361
+Description: AxUI Micro selective routing with a local web panel
+Filename: axui_0.2.0-1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 10233405
+SHA256sum: 6c7ceac5ef9cbd34e42646dd6435b58dd407375a8b0abc45945e303ffb146a89
+

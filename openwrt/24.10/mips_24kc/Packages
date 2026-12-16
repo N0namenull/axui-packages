@@ -1,0 +1,15 @@
+Package: axui
+Version: 0.2.0-1
+Depends: iptables-nft, kmod-nft-nat
+Section: net
+Priority: optional
+Maintainer: AxUI maintainers
+License: GPL-3.0-only
+URL: https://github.com/N0namenull/axui
+Architecture: mips_24kc
+Installed-Size: 30808336
+Description: AxUI Micro selective routing with a local web panel
+Filename: axui_0.2.0-1_mips_24kc.ipk
+Size: 9911645
+SHA256sum: dd4e7d0784705adf9a3b5de2c62a4fd3520be820c95cb67b2a07d4bfd75437ba
+

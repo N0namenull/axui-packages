@@ -1,0 +1,15 @@
+Package: axui
+Version: 0.2.0-1
+Depends: iptables
+Section: net
+Priority: optional
+Maintainer: AxUI maintainers
+License: GPL-3.0-only
+URL: https://github.com/N0namenull/axui
+Architecture: x64-3.2
+Installed-Size: 28895160
+Description: AxUI Micro selective routing with a local web panel
+Filename: axui_0.2.0-1_x64-3.2.ipk
+Size: 10871303
+SHA256sum: b7f1e91b44626ca4fafc3eadf5b1cb0a1c7967cb3bc82c848f0549d5ece87115
+

@@ -1,0 +1,15 @@
+Package: axui
+Version: 0.2.0-1
+Depends: iptables-nft, kmod-nft-nat
+Section: net
+Priority: optional
+Maintainer: AxUI maintainers
+License: GPL-3.0-only
+URL: https://github.com/N0namenull/axui
+Architecture: aarch64_cortex-a53
+Installed-Size: 26745073
+Description: AxUI Micro selective routing with a local web panel
+Filename: axui_0.2.0-1_aarch64_cortex-a53.ipk
+Size: 9754696
+SHA256sum: e7be857b5c33adb417352def9d29c8429045a404f9f7284043628d7dd2e1891d
+
