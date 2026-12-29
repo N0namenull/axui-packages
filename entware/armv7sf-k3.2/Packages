@@ -1,5 +1,5 @@
 Package: axui
-Version: 0.2.0-1
+Version: 0.3.0-1
 Depends: iptables
 Section: net
 Priority: optional
@@ -7,9 +7,9 @@ Maintainer: AxUI maintainers
 License: GPL-3.0-only
 URL: https://github.com/N0namenull/axui
 Architecture: armv7-3.2
-Installed-Size: 27269048
+Installed-Size: 27400177
 Description: AxUI Micro selective routing with a local web panel
-Filename: axui_0.2.0-1_armv7-3.2.ipk
-Size: 10231504
-SHA256sum: 461d56d32d47c5355ca2de4831f3e74b66cf2860b4f27bd98ca0cc74442b0b57
+Filename: axui_0.3.0-1_armv7-3.2.ipk
+Size: 10271869
+SHA256sum: 3948e0706f677f3f9eb7d4a2f3b1232e3638848c674464f3bfef33bd8406ef26
 

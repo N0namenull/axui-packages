@@ -1,5 +1,5 @@
 Package: axui
-Version: 0.2.0-1
+Version: 0.3.0-1
 Depends: iptables-nft, kmod-nft-nat
 Section: net
 Priority: optional
@@ -7,9 +7,9 @@ Maintainer: AxUI maintainers
 License: GPL-3.0-only
 URL: https://github.com/N0namenull/axui
 Architecture: aarch64_generic
-Installed-Size: 26745073
+Installed-Size: 26876192
 Description: AxUI Micro selective routing with a local web panel
-Filename: axui_0.2.0-1_aarch64_generic.ipk
-Size: 9754692
-SHA256sum: f30f484b1dee87873f5aa2ef4b6680bd82945b8be55772b35e3ee934d6400455
+Filename: axui_0.3.0-1_aarch64_generic.ipk
+Size: 9794585
+SHA256sum: 4fe02bb75fe6cd35474e584fab0eee5d8dcc7826c333206f1fd5db734a6055d6
 
